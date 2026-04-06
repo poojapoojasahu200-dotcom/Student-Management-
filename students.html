@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Students</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+
+    <button onclick="addStudent()">Add</button>
+<button id="updateBtn" onclick="updateStudent()" style="display:none;">Update</button>
+
+<h1 style="text-align: center;">Student Management</h1>
+
+<div class="card">
+    <input type="text" id="name" placeholder="Name">
+    <input type="number" id="roll" placeholder="Roll No">
+    <input type="text" id="course" placeholder="Course">
+
+    <select id="branch">
+        <option value="CSE">CSE</option>
+        <option value="ME">ME</option>
+        <option value="CE">CE</option>
+    </select>
+
+    <button onclick="addStudent()">Add</button>
+</div>
+
+<div class="card">
+    <select onchange="filterBranch(this.value)">
+        <option value="All">All Branch</option>
+        <option value="CSE">CSE</option>
+        <option value="ME">ME</option>
+        <option value="CE">CE</option>
+    </select>
+
+    <table>
+        <thead>
+            <tr>
+                <th>Name</th>
+                <th>Roll</th>
+                <th>Course</th>
+                <th>Branch</th>
+                <th>Action</th>
+            </tr>
+        </thead>
+        <tbody id="table"></tbody>
+    </table>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
